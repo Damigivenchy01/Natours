@@ -15,6 +15,7 @@ const mongoSanitize = require('express-mongo-sanitize');
 const cookieParser = require('cookie-parser');
 const xss = require('xss-clean');
 const hpp = require('hpp');
+const compression = require('compression');
 
 if (process.env.NODE_ENV === 'development') {
   app.use(morgan('dev'));
@@ -87,9 +88,11 @@ app.use(
     ],
   }),
 );
+
+app.use(compression());
 // app.use(express.static(`${__dirname}/public`));
 app.use((req, res, next) => {
-  console.log('REQUEST:', req.method, req.originalUrl);
+  //  // console.log('REQUEST:', req.method, req.originalUrl);
   next();
 });
 

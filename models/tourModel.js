@@ -145,12 +145,12 @@ tourSchema.pre('save', function () {
 // });
 
 // tourSchema.pre('save', function() {
-//   console.log('Will save document...');
+//    // console.log('Will save document...');
 //
 // });
 
 // tourSchema.post('save', function(doc, ) {
-//   console.log(doc);
+//    // console.log(doc);
 //
 // });
 
@@ -170,14 +170,14 @@ tourSchema.pre(/^find/, function () {
 });
 
 tourSchema.post(/^find/, function (docs) {
-  console.log(`Query took ${Date.now() - this.start} milliseconds!`);
+  // console.log(`Query took ${Date.now() - this.start} milliseconds!`);
 });
 
 // AGGREGATION MIDDLEWARE
 // tourSchema.pre('aggregate', function() {
 //   this.pipeline().unshift({ $match: { secretTour: { $ne: true } } });
 
-//   console.log(this.pipeline());
+//    // console.log(this.pipeline());
 //
 // });
 

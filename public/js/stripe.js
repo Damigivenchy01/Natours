@@ -2,9 +2,6 @@
 import axios from 'axios';
 import { showAlert } from './alerts';
 
-// const stripe = Stripe(
-//   'pk_test_51SdaSWQcDb5jjDfOMSpi0SqPXTBJ8FJlaIn5rTR3jJduu5VwZZDorOJZN3iJUlvGbQN8S2rptwfLdSyCNLUYHove000QAcmEZf',
-// );
 export const bookTour = async (tourId) => {
   try {
     const res = await axios(`/api/v1/bookings/checkout-session/${tourId}`);

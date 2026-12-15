@@ -34,7 +34,7 @@ if (userDataForm)
     form.append('name', document.getElementById('name').value);
     form.append('email', document.getElementById('email').value);
     form.append('photo', document.getElementById('photo').files[0]);
-    console.log(form);
+    // console.log(form);
 
     updateSettings(form, 'data');
   });
@@ -62,7 +62,7 @@ const bookBtn = document.getElementById('book-tour');
 
 if (bookBtn)
   bookBtn.addEventListener('click', async (e) => {
-    console.log(bookBtn);
+    // console.log(bookBtn);
 
     const tourId = e.target.dataset.tourId;
     bookBtn.disabled = true;
