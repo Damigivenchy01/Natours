@@ -14,15 +14,15 @@ const DB = process.env.DATABASE.replace(
   process.env.DATABASE_PASSWORD,
 );
 mongoose
-  .connect(process.env.DATABASE_LOCAL)
-  // .connect(DB)
+  // .connect(process.env.DATABASE_LOCAL)
+  .connect(DB)
   .then(() => {
     console.log('DB connected successfully');
   });
 
 const port = process.env.PORT || 3000;
 
-app.listen(port, () => {
+const server = app.listen(port, () => {
   console.log(`app running on port ${port}...`);
 });
 process.on('unhandledRejection', (err) => {
@@ -31,3 +31,7 @@ process.on('unhandledRejection', (err) => {
     process.exit(1);
   });
 });
+
+// "engines": {
+//   "node": "24.x"
+// }

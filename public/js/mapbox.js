@@ -1,7 +1,7 @@
 import mapboxgl from 'mapbox-gl';
 
 export const displayMap = (locations) => {
-  mapboxgl.accessToken = process.env.MAPBOX_TOKEN;
+  mapboxgl.accessToken = document.getElementById('map').dataset.token;
   const map = new mapboxgl.Map({
     container: 'map', // container ID
     style: 'mapbox://styles/damigivenchy/cmwruev4100gg01sdgrwca0oy',
