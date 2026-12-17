@@ -32,6 +32,13 @@ process.on('unhandledRejection', (err) => {
   });
 });
 
+process.on('SIGTERM', () => {
+  console.log('🙌 SIGTERM received! shutting down gracefully.');
+  server.close(() => {
+    console.log('🙌 Process terminated');
+  });
+});
+
 // "engines": {
 //   "node": "24.x"
 // }
